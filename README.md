@@ -94,3 +94,23 @@ My long-term goal is to become strong enough in DSA to confidently handle:
 
 > Every accepted solution is not the destination.
 > Understanding the problem is.
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Tree
+|  |
+| ------- |
+| [0104-maximum-depth-of-binary-tree](https://github.com/sujitkr268/DSA-practice-learn/tree/master/0104-maximum-depth-of-binary-tree) |
+## Depth-First Search
+|  |
+| ------- |
+| [0104-maximum-depth-of-binary-tree](https://github.com/sujitkr268/DSA-practice-learn/tree/master/0104-maximum-depth-of-binary-tree) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0104-maximum-depth-of-binary-tree](https://github.com/sujitkr268/DSA-practice-learn/tree/master/0104-maximum-depth-of-binary-tree) |
+## Binary Tree
+|  |
+| ------- |
+| [0104-maximum-depth-of-binary-tree](https://github.com/sujitkr268/DSA-practice-learn/tree/master/0104-maximum-depth-of-binary-tree) |
+<!---LeetCode Topics End-->
