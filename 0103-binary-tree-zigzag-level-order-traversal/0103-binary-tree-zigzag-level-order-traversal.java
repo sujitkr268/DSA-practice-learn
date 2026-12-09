@@ -1,6 +1,6 @@
 class Solution {
     public List<List<Integer>> zigzagLevelOrder(TreeNode root) {
-
+     
      Queue<TreeNode> queue = new LinkedList<>();
 
     List<List<Integer>> list = new ArrayList<>();
@@ -20,10 +20,7 @@ int s = queue.size();
             ans.add(node.val);
             if(node.left!=null) queue.offer(node.left);
                 if(node.right!=null) queue.offer(node.right);
-                
-                
-                
-            }
+}
        
  
 if(turn) Collections.reverse(ans);
