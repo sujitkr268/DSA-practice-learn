@@ -130,4 +130,12 @@ My long-term goal is to become strong enough in DSA to confidently handle:
 |  |
 | ------- |
 | [0543-diameter-of-binary-tree](https://github.com/sujitkr268/DSA-practice-learn/tree/master/0543-diameter-of-binary-tree) |
+## Math
+|  |
+| ------- |
+| [0060-permutation-sequence](https://github.com/sujitkr268/DSA-practice-learn/tree/master/0060-permutation-sequence) |
+## Recursion
+|  |
+| ------- |
+| [0060-permutation-sequence](https://github.com/sujitkr268/DSA-practice-learn/tree/master/0060-permutation-sequence) |
 <!---LeetCode Topics End-->
