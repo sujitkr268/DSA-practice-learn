@@ -138,4 +138,16 @@ My long-term goal is to become strong enough in DSA to confidently handle:
 |  |
 | ------- |
 | [0060-permutation-sequence](https://github.com/sujitkr268/DSA-practice-learn/tree/master/0060-permutation-sequence) |
+## Array
+|  |
+| ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/sujitkr268/DSA-practice-learn/tree/master/0004-median-of-two-sorted-arrays) |
+## Binary Search
+|  |
+| ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/sujitkr268/DSA-practice-learn/tree/master/0004-median-of-two-sorted-arrays) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/sujitkr268/DSA-practice-learn/tree/master/0004-median-of-two-sorted-arrays) |
 <!---LeetCode Topics End-->
