@@ -137,6 +137,7 @@ My long-term goal is to become strong enough in DSA to confidently handle:
 ## Recursion
 |  |
 | ------- |
+| [0021-merge-two-sorted-lists](https://github.com/sujitkr268/DSA-practice-learn/tree/master/0021-merge-two-sorted-lists) |
 | [0060-permutation-sequence](https://github.com/sujitkr268/DSA-practice-learn/tree/master/0060-permutation-sequence) |
 ## Array
 |  |
@@ -150,4 +151,8 @@ My long-term goal is to become strong enough in DSA to confidently handle:
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/sujitkr268/DSA-practice-learn/tree/master/0004-median-of-two-sorted-arrays) |
+## Linked List
+|  |
+| ------- |
+| [0021-merge-two-sorted-lists](https://github.com/sujitkr268/DSA-practice-learn/tree/master/0021-merge-two-sorted-lists) |
 <!---LeetCode Topics End-->
