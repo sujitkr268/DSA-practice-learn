@@ -155,4 +155,8 @@ My long-term goal is to become strong enough in DSA to confidently handle:
 |  |
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/sujitkr268/DSA-practice-learn/tree/master/0021-merge-two-sorted-lists) |
+## String
+|  |
+| ------- |
+| [0006-zigzag-conversion](https://github.com/sujitkr268/DSA-practice-learn/tree/master/0006-zigzag-conversion) |
 <!---LeetCode Topics End-->
