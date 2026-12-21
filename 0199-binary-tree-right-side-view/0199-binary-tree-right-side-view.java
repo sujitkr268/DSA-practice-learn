@@ -16,15 +16,15 @@ class Solution {
             for (int i = 0; i < s; i++) {
                 TreeNode t = q.poll();
 
-                if (t.right != null) {
-                    q.add(t.right);
-                }
-
                 if (t.left != null) {
                     q.add(t.left);
                 }
 
-                if (i == 0) {
+                if (t.right != null) {
+                    q.add(t.right);
+                }
+
+                if (i == s-1) {
                     l.add(t.val);
                 }
             }
