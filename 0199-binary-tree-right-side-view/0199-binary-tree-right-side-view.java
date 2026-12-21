@@ -2,34 +2,20 @@
 class Solution {
     public List<Integer> rightSideView(TreeNode root) {
         List<Integer> l = new ArrayList<>();
-        Queue<TreeNode> q = new LinkedList<>();
-
-        if (root == null) {
-            return l;
-        }
-
-        q.add(root);
-
-        while (!q.isEmpty()) {
-            int s = q.size();
-
-            for (int i = 0; i < s; i++) {
-                TreeNode t = q.poll();
-
-                if (t.left != null) {
-                    q.add(t.left);
-                }
-
-                if (t.right != null) {
-                    q.add(t.right);
-                }
-
-                if (i == s-1) {
-                    l.add(t.val);
-                }
-            }
-        }
-
+        dfs(root, 0, l);
         return l;
+    }
+
+    public void dfs(TreeNode root, int level, List<Integer> l) {
+        if (root == null) {
+            return;
+        }
+
+        if (level == l.size()) {
+            l.add(root.val);
+        }
+
+        dfs(root.right, level + 1, l);
+        dfs(root.left, level + 1, l);
     }
 }
