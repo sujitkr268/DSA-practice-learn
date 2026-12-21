@@ -147,6 +147,7 @@ My long-term goal is to become strong enough in DSA to confidently handle:
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/sujitkr268/DSA-practice-learn/tree/master/0004-median-of-two-sorted-arrays) |
+| [0015-3sum](https://github.com/sujitkr268/DSA-practice-learn/tree/master/0015-3sum) |
 ## Binary Search
 |  |
 | ------- |
@@ -163,4 +164,12 @@ My long-term goal is to become strong enough in DSA to confidently handle:
 |  |
 | ------- |
 | [0006-zigzag-conversion](https://github.com/sujitkr268/DSA-practice-learn/tree/master/0006-zigzag-conversion) |
+## Two Pointers
+|  |
+| ------- |
+| [0015-3sum](https://github.com/sujitkr268/DSA-practice-learn/tree/master/0015-3sum) |
+## Sorting
+|  |
+| ------- |
+| [0015-3sum](https://github.com/sujitkr268/DSA-practice-learn/tree/master/0015-3sum) |
 <!---LeetCode Topics End-->
